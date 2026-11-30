@@ -7,7 +7,7 @@ public class Salem {
 
          System.out.println("Login");
 
-
-        System.out.println("Reda");
+         System.out.println("Reda");
+        System.err.print("Error");
     }
 }
