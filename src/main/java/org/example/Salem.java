@@ -5,5 +5,7 @@ public class Salem {
         System.out.println("Salem");
 
         System.out.println("My name is Salem");
+
+        System.out.println("Create Page Login");
     }
 }
