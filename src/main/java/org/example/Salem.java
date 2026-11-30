@@ -6,5 +6,8 @@ public class Salem {
 
 
          System.out.println("Login");
+
+
+        System.err.print("Error");
     }
 }
